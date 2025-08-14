@@ -16,6 +16,15 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
             //yes
+
+
         }
+
+
     }
 }
+
+fun main() {
+    println("Hello, GitHub!")
+}
+
