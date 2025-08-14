@@ -26,5 +26,8 @@ class MainActivity : AppCompatActivity() {
 
 fun main() {
     println("Hello, GitHub!")
+    println("Hello, GitHub!")
+    println("Hello, GitHub!")
+
 }
 
